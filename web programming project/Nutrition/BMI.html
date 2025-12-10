@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+	<meta charset="UTF-8">
+	<meta charset="UTF-8">
+	<link rel="stylesheet" href="Pages.css"/>
+	
+<head>
+	<title> BMI </title>	
+</head>	
+	
+<body>
+	<script src="BMI.js"></script>
+	<div id ="title">
+		<h3><a href="home.html"><img src="icon2.jpg" width="65" height="65" align="center"></a> Body Mass Index </h3>
+	</div>
+
+<div id="menu">
+		<ul>
+		<li><a href="keto.html" target="_blank"> Ketogenic </a></li>
+		<li><a href="detox.html" target="_blank"> Detox </a></li>
+		<li><a href="low-carb.html" target="_blank"> Low-carb </a></li>
+		<li><a href="vegan.html" target="_blank"> Vegan </a></li>
+		<li><a href="paleo.html" target="_blank"> Paleo </a></li>
+		<li><a href="BMI.html" target="_blank"> BMI </a></li
+		</ul>
+	</div>
+	<div class="subtitle">
+		<img src="besideTitle.jpg" width="65" height="65" align="right">
+	</div>
+	<div class="intro">
+		<h1> we are here to help you calculate your BMI! </h1>
+	</div>
+
+	 <div class="row">
+ 	<div class="leftcolumn">
+		<h3><em> What is BMI? </em></h3>
+		<p>
+		Body mass index (BMI) is a tool that healthcare providers use to estimate the amount of body fat by using your height and weight measurements. It can help assess risk factors for certain health conditions. The BMI is not always an accurate representation of body fatness.
+		</p>
+	</div>
+	</div>
+
+	
+	
+	<div class="row">
+  	<div class="rightcolumn">
+
+	<div id="slideshow-container">
+	<img  src="images/1.jpg" id ="slideshow">
+	<a class="prev" onclick="prev()">&#10094;</a>
+	<a class="next" onclick="next()">&#10095;</a>
+	</div>
+	</div>
+	</div>
+
+
+<div class="row">
+  	<div class="leftcolumn">
+		<h3><em> More about BMI</em></h3>
+		<p>
+		Body mass index (BMI) is a medical screening tool that measures the ratio of your height to your weight to estimate the amount of body fat you have. Healthcare providers calculate BMI by using weight in kilograms (kg) divided by the square of height in meters (m2).
+
+In most people, BMI correlates to body fat — the higher the number, the more body fat you may have — but it’s not accurate in some cases. BMI alone does not diagnose health. Healthcare providers use BMI and other tools and tests to assess someone’s health status and risks.
+		</p>
+	</div>
+	</div>
+
+
+<div class="row">  	
+<div class="leftcolumn">
+		
+        <h2>BMI Calculator</h2>
+        <label>Weight (kg):</label>
+        <input type="number" id="weight" placeholder="Enter your weight">
+	<label> Height (cm):</label>
+        <input type="number" id="height" placeholder="Enter your height">
+	<label>Gender:</label>
+        <select id="gender">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+	<button onclick="calculateBMI()">Calculate BMI</button>
+	<h3>Your BMI is: <span id="result"></span></h3>
+	<h3>Interpretation: <span id="interpretation"></span></h3>
+
+</div>
+</div>
+
+<div class="row">
+ 	<div class="rightcolumn">
+		<h2><strong> You've always been beautiful. Now you're just deciding to be healthier, fitter, faster and stronger!</strong></h2>
+		
+	</div>
+	</div>
+<footer>
+	<div class="footer">
+		 Eat Smart for a Healthy Heart!
+	</div>
+</footer>
+
+</html>

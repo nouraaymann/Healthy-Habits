@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<script>
+		function calc(operator){
+			var inputString = document.calculator.number;
+			if(operator != "="){
+				inputString.value += operator;
+			}
+			else{
+				inputString.value = eval(inputString.value);
+			}
+		}
+	</script>
+</head>
+
+<body>
+	<h1>Simple Calculator</h1>
+	<form name="calculator">
+		<input type="text" size="25" name="number">
+		<br>
+		<input type="button" value="+" onclick="calc(this.value);">
+		<input type="button" value="-" onclick="calc(this.value);">
+		<input type="button" value="*" onclick="calc(this.value);">
+		<input type="button" value="/" onclick="calc(this.value);">
+		<input type="button" value="=" onclick="calc(this.value);">
+	</form>
+</body>
+
+</html>

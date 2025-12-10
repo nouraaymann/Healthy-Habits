@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+
+	<meta charset="UTF-8">
+	<link rel="stylesheet" href="Home style .css"/>
+	
+<head>
+	<title> Healthy Habits </title>	
+</head>	
+	
+<body>
+	<script src="food.js"></script>
+	<div id ="title">
+		<h3> Types of diets </h3>
+	</div>
+
+
+	<div id="menu">
+		<ul>
+		<li><a href="keto.html" target="_blank"> Ketogenic </a></li>
+		<li><a href="detox.html" target="_blank"> Detox </a></li>
+		<li><a href="low-carb.html" target="_blank"> Low-carb </a></li>
+		<li><a href="vegan.html" target="_blank"> Vegan </a></li>
+		<li><a href="paleo.html" target="_blank"> Paleo </a></li>
+		<li><a href="BMI.html" target="_blank"> BMI </a></li
+		</ul>
+	</div>
+	<div class="intro">
+		<img src="besideTitle.jpg" width="65" height="65">
+		<h1> Welcome to Healthy Habits! </h1>
+		<p> We are here to help you choose the best way to live healthy! It's not just a type of diet it's a lifestyle, please fill in this form to know your perfect diet. 
+		</p>
+	</div>
+	<img src="home.jpg" alt="logo" width="780" height="500">
+	<div class="form">
+ 	<fieldset style="width:100%"> 
+	<form onsubmit="return validation()" method="post" name="regForm">
+		<label>Name:</label>
+		<input type="text" name="name" placeholder="Enter your name" size="25" /><br><br>
+
+		<label>Age:</label>
+		<input type="text" name="age" placeholder="Enter your age" size="25" /><br><br>
+
+		<label>Email:</label>
+		<input type="text" name="email" placeholder="Enter your email" size="25" /><br><br>
+
+		<label>Weight:</label>
+		<input type="text" name="weight" placeholder="Enter your weight" size="25" /><br><br>
+
+		<label>Height:</label>
+		<input type="text" name="height" placeholder="Enter your height" size="25" /><br><br>
+
+		<label>How many meals do you eat a day?</label><br>
+		Low <input type="range" name="meals" min="1" max="5" size="25"/> High <br><br>
+
+		<label>How Active are you?</label><br>
+		<input type="radio" name="active" value="sed" size="25" /> Sedentary
+		<input type="radio" name="active" value="la" size="25" /> Light Activity
+		<input type="radio" name="active" value="ma" size="25" /> Moderate Activity
+		<input type="radio" name="active" value="va" size="25" /> Very Active<br><br> 
+
+		<label>Do you suffer from any diseases?</label><br>
+		<textarea name="diseases" size="25"/></textarea><br><br>
+
+		<input type="submit" value="Submit"/>
+		<input type="reset" value="Clear" onclick="clear2();"/>
+		
+	</fieldset>
+	</div> 
+</form>	
+</body>
+
+<footer>
+	<div class="footer">
+ 		Eat Smart for a Healthy Heart!
+	</div>
+</footer>
+</html>

@@ -1,0 +1,96 @@
+	#title{
+	background:#0F52BA;
+	color: white;
+	text-align: center;
+	font-size: 200%;
+	margin: center;
+	border-radius: 10px;
+	font-weight:bold;
+	padding:5px;
+	}
+
+	#menu ul{
+	background:#0F52BA;
+	text-align: center;
+	color: white;
+	font-size: 170%;
+	border-radius: 10px;
+	margin-top:10px;
+	}
+
+	#menu ul li {
+	display:inline;
+	}
+
+	#menu ul li a{
+	color:white;
+	text-decoration: none;
+	padding-left: 30px;
+	padding-right: 30px;
+	}
+	
+	#menu ul li a:hover{
+	background: white;
+	color: black;
+	border-radius: 10px;
+	font-size: 130%;
+	transition: 0.5s;
+	}
+
+	* {
+	box-sizing: border-box;
+	}
+
+	img{
+	border-radius:10px;
+	position: center;
+	}
+
+	
+	#subtitle{
+	font-size:20px;
+	color:#0096FF;
+	}
+
+	.leftcolumn {
+ 	 float: left;
+  	width: 53%;
+	padding:10px;
+	font-size:18px;
+	background:#F0F8FF;
+	margin-top: 5px;
+	margin-left: 2px;
+	border-radius:10px;
+	margin-bottom: 10px;
+
+	}
+
+	.row:after {
+  	display: table;
+	clear: both;
+	}
+
+	.rightcolumn {
+	 float: right;
+  	width: 40%;
+	padding:10px;
+	font-size:18px;
+	background:#F0F8FF;
+	margin-top: 5px;
+	margin-bottom: 10px;
+	margin-left: 2px;
+	border-radius:10px;
+	}
+
+	.footer{
+	clear: both;
+	color: white;
+	text-align: center;
+	margin-top: 10px;
+	border-radius:10px;
+	background:#1269cc ;
+	display: block;
+	font-size: 150%;
+	}
+
+	
